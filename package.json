@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-demo",
+  "version": "1.0.0",
+  "description": "Simple Express API with CI/CD to VPS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
